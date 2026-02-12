@@ -1,0 +1,97 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    padding: 10px;
+    margin: 5px;
+    background-color: darkgrey;
+    height: 1500px;
+}
+
+header{
+    background-color: darkslategray;
+}
+.continer{
+    display: flex;
+    background-color: rgba(169, 169, 169, 0);
+    /* flex-direction: row;
+    flex-wrap: wrap; */
+    flex-flow: row wrap;
+    justify-content: space-around;
+}
+
+.hero ul{
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+}
+
+.logo{
+    display: flex;
+
+}
+.logo h1{
+    display: inline-block;
+    font-size: 80px;
+    align-self: center;
+}
+.logo input{
+    align-self: flex-start;
+    display: inline-block;
+    margin: 10px;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+}
+nav ul li a{
+    color: firebrick;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+main{
+    margin-top: 50px;
+
+}
+
+main section{
+    display: flex;
+     flex-flow: wrap row; 
+    justify-content: center;
+    align-items: center;
+    height: 1500px;
+}
+
+main section div{
+    text-align: center;
+    margin: 10px;
+    transition: .444s ease-in-out;
+    position: relative;
+    
+}
+main section div h4{
+    text-align: left;
+    margin: 5px;
+    color: forestgreen;
+}
+main section div button{
+    position: absolute;
+    bottom: 70px;
+    width: 70%;
+    left: 40px;
+    transition: 1s;
+    opacity: 0;
+}
+main section div:hover{
+    transform: scaleX(1.1);
+    opacity: 1;
+}
+main section div button:hover{
+    opacity: 1;
+}
